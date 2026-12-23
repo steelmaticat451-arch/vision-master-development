@@ -1,0 +1,23 @@
+# Vision Master Development
+
+Central development workspace for the Vision ecosystem.
+
+## Core projects
+- Vision AI
+- Vision
+- Vision Vault
+- Muse / Origin
+- Abdul Amin AI Artist Studio
+- Genesis AI
+- Alchemist AI
+
+## Development principles
+- Independent project branches
+- Clear integration boundaries
+- Documented decisions
+- Tested implementations
+- User approval for external actions
+- No unapproved spending
+
+## Status
+Repository architecture setup.
