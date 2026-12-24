@@ -1,0 +1,26 @@
+name: Vision AI Tests
+
+on:
+  push:
+    branches: [vision-ai]
+  pull_request:
+    branches: [vision-ai]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r vision/requirements.txt
+
+      - name: Run tests
+        run: pytest -q --cov=vision --cov-report=term-missing
